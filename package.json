@@ -1,0 +1,31 @@
+{
+  "name": "pi-keep-uncommitted",
+  "version": "0.1.0",
+  "description": "Refuses a broad git command, such as reset, restore ., stash or clean, in a working tree that holds uncommitted changes, so that an agent cannot discard or unstage work that is not its own.",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "pi-extension",
+    "git",
+    "guard",
+    "agent-safety"
+  ],
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uael/pi-keep-uncommitted.git"
+  },
+  "type": "module",
+  "author": "Abel Lucas",
+  "scripts": {
+    "test": "node --test test/guard.test.mjs"
+  },
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  }
+}
